@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://anirudhnbharadwaj.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://anirudhnbharadwaj.vercel.app/Anirudh_Bharadwaj_CV.pdf"><img src="https://img.shields.io/badge/CV-1F3A5F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Curriculum Vitae" /></a>
-  <a href="https://www.linkedin.com/in/anirudhnbharadwaj-288116214/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/anirudh-n-bharadwaj-288116214/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:anirudhbharadwaj13@gmail.com"><img src="https://img.shields.io/badge/Email-C14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
