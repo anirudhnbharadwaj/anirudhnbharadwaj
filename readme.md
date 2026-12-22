@@ -33,7 +33,7 @@ Before that I spent two years delivering **ISO 13485** computer vision software 
 
 **Right now**
 
-- Taking **INR-Flow** through review at IPMI 2027 with the AI MIND Lab
+- Taking **INR-Flow** through review at IPMI 2027
 - Extending **identity certification** to flow matching super-resolution of brain MRI and to cardiac cine
 - Open to **PhD positions and research roles** in medical imaging and computer vision in 2027
 
