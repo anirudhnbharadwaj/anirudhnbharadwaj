@@ -65,12 +65,12 @@ I designed and built the method, its ablations and the 3D evaluation pipeline, i
 </tr>
 </table>
 
-### [INR-Flow: what drives accuracy in learned registration](https://github.com/anirudhnbharadwaj/INR-Flow)
+### [INR-Flow: what drives accuracy in learned registration](https://github.com/anirudhnbharadwaj/INR-Flow-Registration)
 
 <table>
 <tr>
 <td width="48%" valign="top">
-  <a href="https://github.com/anirudhnbharadwaj/INR-Flow"><img src="assets/inr-flow-registration.png" alt="INR-Flow: one brain registered to an atlas, with deformation grids and Jacobian maps" /></a>
+  <a href="https://github.com/anirudhnbharadwaj/INR-Flow-Registration"><img src="assets/inr-flow-registration.png" alt="INR-Flow: one brain registered to an atlas, with deformation grids and Jacobian maps" /></a>
 </td>
 <td valign="top">
 
@@ -82,7 +82,7 @@ review at IPMI 2027.**
 - Zero-shot on OASIS, leads the matched U-Net on **188 of 197** pairs
 - An exact decomposition of what a network contributes and what refinement recovers
 
-[Overview](https://github.com/anirudhnbharadwaj/INR-Flow) · [Project page](https://anirudhnbharadwaj.vercel.app/work#inr-flow) · [Summary](https://anirudhnbharadwaj.vercel.app/notes/what-drives-registration)
+[Overview](https://github.com/anirudhnbharadwaj/INR-Flow-Registration) · [Project page](https://anirudhnbharadwaj.vercel.app/work#inr-flow) · [Summary](https://anirudhnbharadwaj.vercel.app/notes/what-drives-registration)
 
 </td>
 </tr>
