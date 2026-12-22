@@ -1,8 +1,10 @@
-<h1 align="center">Anirudh Narasimha Bharadwaj</h1>
-
 <p align="center">
-  <b>Deep learning for 3D medical imaging</b><br>
-  Image registration &nbsp;&middot;&nbsp; Generative MRI enhancement &nbsp;&middot;&nbsp; Efficient foundation models
+  <a href="https://anirudhnbharadwaj.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <img src="assets/banner-light.svg" width="100%" alt="Anirudh Narasimha Bharadwaj. Deep learning for 3D medical imaging: image registration, generative MRI enhancement, efficient foundation models.">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -17,34 +19,47 @@
   <img src="https://img.shields.io/badge/Open%20to-PhD%20positions%20and%20research%20roles%2C%202027-0369A1?style=flat-square" alt="Open to PhD positions and research roles in 2027" />
 </p>
 
----
-
-I build deep learning methods for 3D medical imaging and the experiments that show why they work. I
-completed my **M.S. in Computer Vision at the University of Central Florida** on 11 December 2026
-(GPA 3.875 / 4.00), and I am first author of a registration study under review at **IPMI 2027**.
+I build deep learning methods for 3D medical imaging, and the experiments that show why they work. I
+completed my **M.S. in Computer Vision at the University of Central Florida** on December 11, 2026
+(GPA 3.875 / 4.00), and I am the first author of a registration study under review at **IPMI 2027**.
 Before that I spent two years delivering **ISO 13485** computer vision software for medical devices.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+    <img src="assets/metrics-light.svg" width="100%" alt="105 of 115 brain MRI cases won against the strongest retrained baseline. 5.5M parameters in INR-Flow, 12% of the strongest baseline. 1.45 times faster DINOv3 segmentation with BALM at equal validation Dice. 188 of 197 zero-shot OASIS pairs ahead of the matched U-Net.">
+  </picture>
+</p>
+
+**Right now**
+
+- Taking **INR-Flow** through review at IPMI 2027 with the AI MIND Lab
+- Extending **identity certification** to flow matching super-resolution of brain MRI and to cardiac cine
+- Open to **PhD positions and research roles** in medical imaging and computer vision in 2027
 
 ## Featured
 
-### [BALM: boundary aware token merging for vision transformers](https://github.com/anirudhnbharadwaj/BALM)
+### [BALM: boundary-aware token merging for a frozen DINOv3](https://github.com/anirudhnbharadwaj/BALM)
 
 <table>
 <tr>
-<td width="46%" valign="top">
-  <a href="https://github.com/anirudhnbharadwaj/BALM"><img src="assets/balm-dice-vs-latency.png" alt="BALM: Dice against measured latency on 187 validation patients" /></a>
+<td width="48%" valign="top">
+  <a href="https://github.com/anirudhnbharadwaj/BALM"><img src="assets/balm-report-latency.png" alt="Macro Dice against measured latency: BALM leads lower input resolution at every matched latency from 24 ms" /></a>
 </td>
 <td valign="top">
 
 A frozen **DINOv3 ViT-B/16** segments brain tumors with **100 of its 225 tokens** at the full model's
-validation accuracy. A **769 parameter** probe reads the first block, finds the tumor, and tells the
+validation accuracy. A **769-parameter** probe reads the first block, finds the tumor, and tells the
 model where to spend its compute.
 
 - **0.8347 vs 0.8346** macro Dice, **1.45× faster**
 - **+0.075 to +0.13 Dice** over lower resolution at matched latency
-- Boundary token error stays at the full model's **10.8%**
-- 187 validation patients, 45 variants, 75 unit tests
+- Boundary-token error stays at the full model's **10.8%**
+- Four minutes of decoder fine-tuning lifts it to **0.8448**
 
-Designed and built by me in a team of four, CAP 6411.
+I designed and built the method, its ablations and the 3D evaluation pipeline, in a team of four.
+
+[Code](https://github.com/anirudhnbharadwaj/BALM) · [Report](https://github.com/anirudhnbharadwaj/BALM/blob/main/report.pdf) · [Project page](https://anirudhnbharadwaj.vercel.app/projects/balm)
 
 </td>
 </tr>
@@ -54,7 +69,7 @@ Designed and built by me in a team of four, CAP 6411.
 
 <table>
 <tr>
-<td width="46%" valign="top">
+<td width="48%" valign="top">
   <a href="https://github.com/anirudhnbharadwaj/INR-Flow"><img src="assets/inr-flow-registration.png" alt="INR-Flow: one brain registered to an atlas, with deformation grids and Jacobian maps" /></a>
 </td>
 <td valign="top">
@@ -64,8 +79,10 @@ review at IPMI 2027.**
 
 - Wins **105 of 115** IXI cases against the strongest of eight retrained baselines, with **12%** of its parameters
 - Five backbones from 0.27M to 47M parameters under one setup, 28 ablations
-- Zero shot on OASIS, leads the matched U-Net on **188 of 197** pairs
+- Zero-shot on OASIS, leads the matched U-Net on **188 of 197** pairs
 - An exact decomposition of what a network contributes and what refinement recovers
+
+[Overview](https://github.com/anirudhnbharadwaj/INR-Flow) · [Project page](https://anirudhnbharadwaj.vercel.app/work#inr-flow) · [Summary](https://anirudhnbharadwaj.vercel.app/notes/what-drives-registration)
 
 </td>
 </tr>
@@ -73,11 +90,25 @@ review at IPMI 2027.**
 
 ### [Measured, or imagined? Certifying enhanced MRI](https://anirudhnbharadwaj.vercel.app/projects/identity-certified-mri)
 
-A way to tell patient specific detail from population typical detail in generated scans, and to
-certify the finest scale that belongs to the patient. On 209 brains the certificate stopped at
-**3.1 mm** against a designed limit of 3.2 mm, and certified rendering raised a generative sampler from
-**22.19 to 24.01 dB**. Demonstrated on real paired 64 mT and 3 T scans and on 150 cardiac studies. The
-extension to flow matching models is under way.
+<table>
+<tr>
+<td width="48%" valign="top">
+  <a href="https://anirudhnbharadwaj.vercel.app/projects/identity-certified-mri"><img src="assets/certified-brain.png" alt="Enhanced brain MRI from several methods, with identity and detail measured by spatial scale" /></a>
+</td>
+<td valign="top">
+
+A way to tell patient-specific detail from population-typical detail in generated scans, and to
+certify the finest scale that belongs to the patient.
+
+- Certified **3.1 mm** against a designed limit of 3.2 mm on **209 brains**
+- Certified rendering raises a generative sampler from **22.19 to 24.01 dB**
+- Demonstrated on real paired **64 mT and 3 T** scans and on **150 cardiac studies**
+
+[Project page](https://anirudhnbharadwaj.vercel.app/projects/identity-certified-mri) · [Notes](https://anirudhnbharadwaj.vercel.app/notes)
+
+</td>
+</tr>
+</table>
 
 ## Publications
 
@@ -90,11 +121,11 @@ extension to flow matching models is under way.
 
 | Repository | What it does | Result |
 |---|---|---|
-| **[SAM + LoRA](https://github.com/anirudhnbharadwaj/Efficient-Fine-Tuning-of-SAM-with-LoRA)** | Adapts a 643.7M parameter foundation model to nuclei segmentation on NuInsSeg by training **1.04%** of its weights | Dice 0.823, AJI 0.625, PQ 0.572 |
-| **[From Nuclei to Tissue](https://github.com/anirudhnbharadwaj/From-Nuclei-to-Tissue-A-Panoptic-Approach-in-Melanoma-Histopathology)** | Two specialist models for tumor infiltrating lymphocytes in melanoma | AJI 0.62, PQ 0.54, macro F1 0.65 |
+| **[SAM + LoRA](https://github.com/anirudhnbharadwaj/Efficient-Fine-Tuning-of-SAM-with-LoRA)** | Adapts a 643.7M-parameter foundation model to nuclei segmentation on NuInsSeg by training **1.04%** of its weights | Dice 0.823, AJI 0.625, PQ 0.572 |
+| **[From Nuclei to Tissue](https://github.com/anirudhnbharadwaj/From-Nuclei-to-Tissue-A-Panoptic-Approach-in-Melanoma-Histopathology)** | Two specialist models for tumor-infiltrating lymphocytes in melanoma | AJI 0.62, PQ 0.54, macro F1 0.65 |
 | **[BraTS 2021](https://github.com/anirudhnbharadwaj/BraTS-2021)** | Attention U-Net against a standard U-Net with everything else fixed | HD95 12 to **10 mm** at equal Dice (0.88) |
-| **[3D U-Net](https://github.com/anirudhnbharadwaj/3D-U-Net-for-Brain-Tumor-Segmentation)** | Five fold volumetric tumor segmentation in MONAI, reported per case | Whole tumor Dice 0.618 |
-| **[Pneumonia, ResNet-34](https://github.com/anirudhnbharadwaj/Pneumonia-Classification-using-ResNet-34)** | Transfer learning on chest radiographs with per class analysis | 82% accuracy, 0.99 pneumonia recall |
+| **[3D U-Net](https://github.com/anirudhnbharadwaj/3D-U-Net-for-Brain-Tumor-Segmentation)** | Five-fold volumetric tumor segmentation in MONAI, reported per case | Whole tumor Dice 0.618 |
+| **[Pneumonia, ResNet-34](https://github.com/anirudhnbharadwaj/Pneumonia-Classification-using-ResNet-34)** | Transfer learning on chest radiographs with per-class analysis | 82% accuracy, 0.99 pneumonia recall |
 
 ## Signals and classical vision, written from scratch in MATLAB
 
@@ -112,14 +143,14 @@ extension to flow matching models is under way.
 </p>
 
 **Medical imaging.** 3D MRI and CT, diffeomorphic registration, super-resolution, segmentation, k-space
-and low field degradation models, MONAI, ANTs, NiftyReg, FreeSurfer, SimpleITK.
+and low-field degradation models, MONAI, ANTs, NiftyReg, FreeSurfer, SimpleITK.
 
 **Deep learning.** Flow matching, implicit neural representations, U-Nets and vision transformers,
-DINOv3, SAM, LoRA, token merging, Hugging Face, Optuna, Weights and Biases, multi GPU training on H100
+DINOv3, SAM, LoRA, token merging, Hugging Face, Optuna, Weights and Biases, multi-GPU training on H100
 and A100 with SLURM.
 
-**Evaluation.** Matched control ablations, exact paired tests with Holm correction, subject level
-bootstrap, zero shot tests on unseen cohorts, latency benchmarking.
+**Evaluation.** Matched-control ablations, exact paired tests with Holm correction, subject-level
+bootstrap, zero-shot tests on unseen cohorts, latency benchmarking.
 
 <p align="center">
   <a href="https://anirudhnbharadwaj.vercel.app"><b>anirudhnbharadwaj.vercel.app</b></a>
