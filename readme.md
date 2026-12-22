@@ -1,143 +1,128 @@
 <h1 align="center">Anirudh Narasimha Bharadwaj</h1>
 
 <p align="center">
-  <a href="https://anirudhnbharadwaj.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Anatomy+as+a+continuous+function%2C+not+a+grid+of+numbers.;Medical+image+analysis+and+implicit+neural+representations;Deformable+registration%2C+uncertainty%2C+honest+validation" alt="Anatomy as a continuous function, not a grid of numbers" />
-  </a>
+  <b>Deep learning for 3D medical imaging</b><br>
+  Image registration &nbsp;&middot;&nbsp; Generative MRI enhancement &nbsp;&middot;&nbsp; Efficient foundation models
 </p>
 
 <p align="center">
   <a href="https://anirudhnbharadwaj.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://arxiv.org/abs/2605.01391"><img src="https://img.shields.io/badge/arXiv-2605.01391-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv 2605.01391" /></a>
-  <a href="https://www.linkedin.com/in/anirudhnbharadwaj-288116214/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://anirudhnbharadwaj.vercel.app/Anirudh_Bharadwaj_CV.pdf"><img src="https://img.shields.io/badge/CV-1F3A5F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Curriculum Vitae" /></a>
+  <a href="https://www.linkedin.com/in/anirudhnbharadwaj-288116214/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:anirudhbharadwaj13@gmail.com"><img src="https://img.shields.io/badge/Email-C14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/M.S.%20Computer%20Vision-UCF-FFC904?style=flat-square&logo=googlescholar&logoColor=black" alt="M.S. Computer Vision, UCF" />
-  <img src="https://img.shields.io/badge/Graduating-December%202026-334155?style=flat-square" alt="Graduating December 2026" />
-  <img src="https://img.shields.io/badge/Open%20to-PhD%20positions%20from%20Jan%202027-0369A1?style=flat-square" alt="Open to PhD positions from January 2027" />
+  <img src="https://img.shields.io/badge/M.S.%20Computer%20Vision-UCF%2C%20December%202026-FFC904?style=flat-square&logoColor=black" alt="M.S. Computer Vision, UCF, December 2026" />
+  <img src="https://img.shields.io/badge/Open%20to-PhD%20positions%20and%20research%20roles%2C%202027-0369A1?style=flat-square" alt="Open to PhD positions and research roles in 2027" />
 </p>
 
 ---
 
-I am finishing an **M.S. in Computer Vision at the University of Central Florida**, where I work on
-how to represent the deformation between two human bodies.
+I build deep learning methods for 3D medical imaging and the experiments that show why they work. I
+completed my **M.S. in Computer Vision at the University of Central Florida** on 11 December 2026
+(GPA 3.875 / 4.00), and I am first author of a registration study under review at **IPMI 2027**.
+Before that I spent two years delivering **ISO 13485** computer vision software for medical devices.
 
-Almost every deep learning method for registration predicts a displacement vector at every voxel of
-a fixed lattice. That choice is so standard it is rarely defended, and it quietly costs three
-things. The field only exists where the grid has nodes, its derivatives are piecewise constant, and
-the discretisation itself can produce warps that fold. My first author paper replaces the lattice
-with a field you can evaluate at any coordinate, then spends most of its length testing whether that
-actually mattered.
+## Featured
 
-Before graduate school I spent two years building **regulated medical device software** under ISO
-13485. That is where I learned how far a method has to travel before anyone can use it on a patient.
-
-> The result I am most willing to be judged on is one that went against me. To separate the
-> representation from the training objective, I built a matched lattice control that shared the
-> loss, the integrator, the data, the schedule and an equal tuning budget. **It beat my model on 6
-> of 9 metrics** on isotropic data. I reported it, traced the mechanism, cut eight of my own
-> components that improved results on removal, and narrowed the claim to what the evidence supports.
-
----
-
-## Papers
-
-| | Venue | Role |
-|---|---|---|
-| **QueryPhi**: Continuous Diffeomorphic 3D Registration with Implicit Neural Velocity Fields | NeurIPS 2026, under review | First author |
-| **[VISTA](https://arxiv.org/abs/2605.01391)**: Video Interaction Spatio-Temporal Analysis Benchmark, [project page](https://aaparcedo.github.io/VISTA/) | CVPR 2026, PVUW Workshop | Co-author |
-
-<sub>The QueryPhi preprint is submitted to arXiv and still processing, so there is no public
-identifier for it yet. The anisotropy and topology analysis is part of that same paper, not a
-separate one. Full manuscript available on request.</sub>
-
-### QueryPhi at a glance
+### [BALM: boundary aware token merging for vision transformers](https://github.com/anirudhnbharadwaj/BALM)
 
 <table>
 <tr>
-  <td align="center"><b>0.7726</b><br><sub>IXI atlas Dice<br>first of ten methods</sub></td>
-  <td align="center"><b>5.51M</b><br><sub>parameters<br>8.5 times smaller than transformers</sub></td>
-  <td align="center"><b>0.0001%</b><br><sub>folded voxels<br>near fold free, measured</sub></td>
-  <td align="center"><b>1.502 mm</b><br><sub>OASIS zero shot HD95<br>best of nine methods</sub></td>
+<td width="46%" valign="top">
+  <a href="https://github.com/anirudhnbharadwaj/BALM"><img src="assets/balm-dice-vs-latency.png" alt="BALM: Dice against measured latency on 187 validation patients" /></a>
+</td>
+<td valign="top">
+
+A frozen **DINOv3 ViT-B/16** segments brain tumors with **100 of its 225 tokens** at the full model's
+validation accuracy. A **769 parameter** probe reads the first block, finds the tumor, and tells the
+model where to spend its compute.
+
+- **0.8347 vs 0.8346** macro Dice, **1.45× faster**
+- **+0.075 to +0.13 Dice** over lower resolution at matched latency
+- Boundary token error stays at the full model's **10.8%**
+- 187 validation patients, 45 variants, 75 unit tests
+
+Designed and built by me in a team of four, CAP 6411.
+
+</td>
 </tr>
 </table>
 
-A modulated SIREN decodes a stationary velocity field over a PWC/RAFT style correlation pyramid,
-integrated by scaling and squaring so the Jacobian is available analytically at any continuous
-coordinate. Training is fully unsupervised. The Dice weight is exactly zero, and labels only score
-the result.
+### [INR-Flow: what drives accuracy in learned registration](https://github.com/anirudhnbharadwaj/INR-Flow)
 
-**Where it is not first, stated plainly.** On subject to subject pairwise registration it comes
-*second* at 0.7750, behind TransMorph-bspl at 0.7847. On the OASIS transfer, TransMorph scores 0.008
-higher on raw Dice, though it folds 0.86% of voxels against 0.0003%. The claim that survived the
-control is about topology under anisotropic sampling: fold free in **88% (38/43)** of tuned
-configurations against **9% (3/34)** for the lattice, with no difference at all on near isotropic CT.
+<table>
+<tr>
+<td width="46%" valign="top">
+  <a href="https://github.com/anirudhnbharadwaj/INR-Flow"><img src="assets/inr-flow-registration.png" alt="INR-Flow: one brain registered to an atlas, with deformation grids and Jacobian maps" /></a>
+</td>
+<td valign="top">
 
----
+*Disentangling the Drivers of Learned Deformable Medical Image Registration.* **First author, under
+review at IPMI 2027.**
 
-## Selected work here
+- Wins **105 of 115** IXI cases against the strongest of eight retrained baselines, with **12%** of its parameters
+- Five backbones from 0.27M to 47M parameters under one setup, 28 ablations
+- Zero shot on OASIS, leads the matched U-Net on **188 of 197** pairs
+- An exact decomposition of what a network contributes and what refinement recovers
 
-### Medical imaging
+</td>
+</tr>
+</table>
 
-| Repository | What it is | Result |
+### [Measured, or imagined? Certifying enhanced MRI](https://anirudhnbharadwaj.vercel.app/projects/identity-certified-mri)
+
+A way to tell patient specific detail from population typical detail in generated scans, and to
+certify the finest scale that belongs to the patient. On 209 brains the certificate stopped at
+**3.1 mm** against a designed limit of 3.2 mm, and certified rendering raised a generative sampler from
+**22.19 to 24.01 dB**. Demonstrated on real paired 64 mT and 3 T scans and on 150 cardiac studies. The
+extension to flow matching models is under way.
+
+## Publications
+
+| | Venue | Role |
 |---|---|---|
-| **[SAM + LoRA](https://github.com/anirudhnbharadwaj/Efficient-Fine-Tuning-of-SAM-with-LoRA)** | Adapting a 643.7M parameter foundation model to nuclei segmentation by training **1.04%** of its weights | Dice 0.8233, AJI 0.6197, PQ 0.5724 |
-| **[BraTS-2021](https://github.com/anirudhnbharadwaj/BraTS-2021)** | Standard against attention gated U-Net, one config file so architecture is the only difference | Dice **identical** (0.88 WT), HD95 12 to **10 mm** |
-| **[3D U-Net](https://github.com/anirudhnbharadwaj/3D-U-Net-for-Brain-Tumor-Segmentation)** | Five fold cross validation on volumetric tumor MRI, reported as distributions rather than means | WT Dice 0.6181, per case ET bimodal 0.08 to 0.84 |
-| **[From Nuclei to Tissue](https://github.com/anirudhnbharadwaj/From-Nuclei-to-Tissue-A-Panoptic-Approach-in-Melanoma-Histopathology)** | Two specialists rather than one shared backbone, for TIL assessment in melanoma | AJI 0.62, PQ 0.54, macro F1 0.65 |
-| **[Pneumonia / ResNet-34](https://github.com/anirudhnbharadwaj/Pneumonia-Classification-using-ResNet-34)** | Transfer learning against training from scratch on chest radiographs | 82% vs 70%, recall split 0.55 / 0.99 |
+| **Disentangling the Drivers of Learned Deformable Medical Image Registration** | IPMI 2027, under review | First author |
+| **[VISTA: Video Interaction Spatio-Temporal Analysis Benchmark](https://arxiv.org/abs/2605.01391)**, [project page](https://aaparcedo.github.io/VISTA/) | CVPR 2026 Workshop (PVUW) | Co-author |
 
-<sub>Attention gates buy boundary accuracy, not overlap. Reported on Dice alone the honest conclusion
-would have been that they do nothing, and that conclusion would have been wrong.</sub>
+## More medical imaging
 
-### Signals and classical vision, written from scratch in MATLAB
+| Repository | What it does | Result |
+|---|---|---|
+| **[SAM + LoRA](https://github.com/anirudhnbharadwaj/Efficient-Fine-Tuning-of-SAM-with-LoRA)** | Adapts a 643.7M parameter foundation model to nuclei segmentation on NuInsSeg by training **1.04%** of its weights | Dice 0.823, AJI 0.625, PQ 0.572 |
+| **[From Nuclei to Tissue](https://github.com/anirudhnbharadwaj/From-Nuclei-to-Tissue-A-Panoptic-Approach-in-Melanoma-Histopathology)** | Two specialist models for tumor infiltrating lymphocytes in melanoma | AJI 0.62, PQ 0.54, macro F1 0.65 |
+| **[BraTS 2021](https://github.com/anirudhnbharadwaj/BraTS-2021)** | Attention U-Net against a standard U-Net with everything else fixed | HD95 12 to **10 mm** at equal Dice (0.88) |
+| **[3D U-Net](https://github.com/anirudhnbharadwaj/3D-U-Net-for-Brain-Tumor-Segmentation)** | Five fold volumetric tumor segmentation in MONAI, reported per case | Whole tumor Dice 0.618 |
+| **[Pneumonia, ResNet-34](https://github.com/anirudhnbharadwaj/Pneumonia-Classification-using-ResNet-34)** | Transfer learning on chest radiographs with per class analysis | 82% accuracy, 0.99 pneumonia recall |
 
-| Repository | The question |
+## Signals and classical vision, written from scratch in MATLAB
+
+| Repository | What it shows |
 |---|---|
-| **[Wiener Filter](https://github.com/anirudhnbharadwaj/Wiener-Filter)** | How much does restoration depend on an assumption you cannot measure? A deliberate two degree error in the motion angle answers it. |
-| **[Median Filter](https://github.com/anirudhnbharadwaj/Median-Filter)** | A switching filter that detects impulses before replacing them, so clean pixels survive. Recursive gain saturates after 4 or 5 passes. |
-| **[Fourier vs Haar](https://github.com/anirudhnbharadwaj/Image-Compression_Fourier-vs-Haar-Wavelets)** | Same images, two bases. Haar holds a **5 to 15 dB** SNR advantage at every ratio from 2 to 50. |
-| **[Color Transformations](https://github.com/anirudhnbharadwaj/Color-Transformations)** | Palette transfer by distribution matching in a decorrelated colour space. |
+| **[Wiener Filter](https://github.com/anirudhnbharadwaj/Wiener-Filter)** | Deconvolution under average, Gaussian and motion blur, with controlled changes to the assumed noise and angle |
+| **[Median Filter](https://github.com/anirudhnbharadwaj/Median-Filter)** | A switching filter that detects impulses first, so clean pixels survive |
+| **[Fourier vs Haar](https://github.com/anirudhnbharadwaj/Image-Compression_Fourier-vs-Haar-Wavelets)** | Two bases at ratios from 2 to 50, with Haar ahead by **6 to 14 dB** SNR at 2 to 1 |
+| **[Color Transformations](https://github.com/anirudhnbharadwaj/Color-Transformations)** | Palette transfer by matching mean and covariance through the SVD |
 
----
-
-## What I work with
+## Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,matlab,cpp,ts,react,nextjs,tailwind,docker,linux,git,latex&theme=dark" alt="Python, PyTorch, MATLAB, C++, TypeScript, React, Next.js, Tailwind, Docker, Linux, Git, LaTeX" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,matlab,cpp,ts,react,nextjs,docker,linux,git,latex&theme=dark" alt="Python, PyTorch, MATLAB, C++, TypeScript, React, Next.js, Docker, Linux, Git, LaTeX" />
 </p>
 
-**Imaging.** Diffeomorphic registration, stationary velocity fields, scaling and squaring, LDDMM,
-B-splines, SIREN and FiLM modulated implicit fields, U-Net, SwinUNETR, DynUNet, Mask R-CNN, SAM and
-LoRA, LNCC, MIND-SSC, NGF, mutual information, FreeSurfer, ANTs, NiftyReg, SimpleITK, nibabel, NIfTI
-and DICOM.
+**Medical imaging.** 3D MRI and CT, diffeomorphic registration, super-resolution, segmentation, k-space
+and low field degradation models, MONAI, ANTs, NiftyReg, FreeSurfer, SimpleITK.
 
-**Modelling.** Jacobian determinants and log Jacobian dispersion, variational regularisation with
-diffusion, bending, kinetic energy and log barrier terms, cost volume and optical flow, Fourier,
-wavelets and sampling theory, Hessian spectrum and loss landscape analysis, heteroscedastic
-uncertainty.
+**Deep learning.** Flow matching, implicit neural representations, U-Nets and vision transformers,
+DINOv3, SAM, LoRA, token merging, Hugging Face, Optuna, Weights and Biases, multi GPU training on H100
+and A100 with SLURM.
 
-**Validation.** Subject level rather than pair level bootstrap, paired Wilcoxon with Holm
-correction, Friedman with Nemenyi critical difference diagrams, Wilson intervals, trend and
-interaction tests, ablation and attribution design.
-
-**Infrastructure.** PyTorch, MONAI, Optuna, Weights and Biases, SLURM job arrays and GPU accounting,
-H100 and A100, multi GPU and mixed precision.
-
----
-
-## Currently
-
-- Teaching assistant for **CAP 4453 Robot Vision** at UCF
-- Finishing the **anisotropy and topology** study on abdominal MR and CT
-- **Applying for PhD positions starting 2027**
+**Evaluation.** Matched control ablations, exact paired tests with Holm correction, subject level
+bootstrap, zero shot tests on unseen cohorts, latency benchmarking.
 
 <p align="center">
   <a href="https://anirudhnbharadwaj.vercel.app"><b>anirudhnbharadwaj.vercel.app</b></a>
   &nbsp;&bull;&nbsp;
   <a href="mailto:anirudhbharadwaj13@gmail.com">anirudhbharadwaj13@gmail.com</a>
-  &nbsp;&bull;&nbsp;
-  <a href="mailto:an517162@ucf.edu">an517162@ucf.edu</a>
 </p>
