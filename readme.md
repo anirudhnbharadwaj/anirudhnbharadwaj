@@ -115,7 +115,7 @@ certify the finest scale that belongs to the patient.
 | | Venue | Role |
 |---|---|---|
 | **Disentangling the Drivers of Learned Deformable Medical Image Registration** | IPMI 2027, under review | First author |
-| **[VISTA: Video Interaction Spatio-Temporal Analysis Benchmark](https://arxiv.org/abs/2605.01391)**, [project page](https://aaparcedo.github.io/VISTA/) | CVPR 2026 Workshop (PVUW) | Co-author |
+| **[VISTA: A Benchmark for Spatio-Temporal Interaction Understanding in Videos](https://openaccess.thecvf.com/content/CVPR2026W/PVUW/html/Aparcedo_VISTA_A_Benchmark_for_Spatio-Temporal_Interaction_Understanding_in_Videos_CVPRW_2026_paper.html)**, [arXiv](https://arxiv.org/abs/2605.01391), [code](https://github.com/aaparcedo/VISTA) | CVPR 2026 Workshop (PVUW) | Co-author |
 
 ## More medical imaging
 
