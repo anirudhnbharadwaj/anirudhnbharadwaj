@@ -34,7 +34,7 @@ Before that I spent two years delivering **ISO 13485** computer vision software 
 **Right now**
 
 - Taking **INR-Flow** through review at IPMI 2027
-- Extending **identity certification** to flow matching super-resolution of brain MRI and to cardiac cine
+- Taking **certified MRI enhancement** to real paired low-field scans, after a flow matching study on two scanner vendors
 - Open to **PhD positions and research roles** in medical imaging and computer vision in 2027
 
 ## Featured
@@ -97,11 +97,12 @@ review at IPMI 2027.**
 </td>
 <td valign="top">
 
-A way to tell patient-specific detail from population-typical detail in generated scans, and to
-certify the finest scale that belongs to the patient.
+A calibrated certificate for the finest detail in a generated scan that belongs to the patient,
+with a set limit on the error rate. It builds on the comparison of [Khole et al. (2026)](https://arxiv.org/abs/2609.36837).
 
 - Certified **3.1 mm** against a designed limit of 3.2 mm on **209 brains**
 - Certified rendering raises a generative sampler from **22.19 to 24.01 dB**
+- Flow matching certified to **2.2 mm** on Philips and **2.6 mm** on an unseen GE scanner
 - Demonstrated on real paired **64 mT and 3 T** scans and on **150 cardiac studies**
 
 [Project page](https://anirudhnbharadwaj.vercel.app/projects/identity-certified-mri) · [Notes](https://anirudhnbharadwaj.vercel.app/notes)
